@@ -1,0 +1,104 @@
+Chunks: 191
+Text chunks: 48
+Table chunks: 143
+Shortest: 12 words, longest: 227 words
+
+[guide.pdf-p10-c1] text, printed page 2
+1. Introduction Within this document, an event is any observable occurrence that involves computing assets, including physical and virtual platforms, networks, services, and cloud environments. Examples of events are user login attempts, the installation of software updates, and an application responding to a transaction request. Many events focus on security or have security implications. Adverse events are any events associated with a negative consequence regardless of cause, including natural disasters, power failures, or cybersecurity attacks. This guide addresses only adverse cybersecurity events. Additional analysis is often needed to determine whether adverse cybersecurity events indicate that a cybersecurity incident has occurred. A cybersecurity incident (or simply incident) is …an occurrence that actually or imminently jeopardizes, without lawful authority, the integrity, confidentiality, or availability of information or an information system; or constitutes a violation or imminent threat of violation of law, security policies, security procedures, or acceptable use policies. [FISMA2014] Examples of incidents include an attacker: • Employing a botnet to send high volumes of connection requests to an internet-facing service, making it unavailable to legitimate service users • Obtaining administrative credentials at a software-as-a-service provider, which puts sensitive tenant data entrusted to that provider at risk • Intruding upon an organization’s
+
+[guide.pdf-p10-c2] text, printed page 2
+high volumes of connection requests to an internet-facing service, making it unavailable to legitimate service users • Obtaining administrative credentials at a software-as-a-service provider, which puts sensitive tenant data entrusted to that provider at risk • Intruding upon an organization’s business network to steal credentials and use them to instruct industrial control systems to shut down or destroy critical physical components, causing a major service disruption • Deploying ransomware to prevent the use of computer systems and cause multiple data breaches by copying files from those systems • Using phishing emails to compromise user accounts and using those accounts to commit financial fraud • Identifying a new vulnerability in network management appliances and exploiting the vulnerability to gain unauthorized access to network communications • Compromising a vendor’s software, which is subsequently distributed to customers in its compromised state Because of the damage that cybersecurity incidents can inflict on organizations and their customers, business partners, and others, it is vital to respond quickly and effectively when an incident occurs. Effective implementation of incident response processes enables systematic responses to and recovery from incidents by analyzing information and taking appropriate action. This reduces cybersecurity and enterprise risks by minimizing data loss or
+
+[guide.pdf-p10-c3] text, printed page 2
+respond quickly and effectively when an incident occurs. Effective implementation of incident response processes enables systematic responses to and recovery from incidents by analyzing information and taking appropriate action. This reduces cybersecurity and enterprise risks by minimizing data loss or theft, the disruption of services, and the overall impact of incidents. Lessons learned from incident response activities and root cause analysis help improve cybersecurity risk management and
+
+[guide.pdf-p14-c1] text, printed page 6
+(e.g., detecting the presence of a new threat and characterizing its behavior) and communicate those lessons to the appropriate personnel so that the organization’s incident response and other cybersecurity risk management policies, processes, and practices can be adjusted as needed. Table 1 maps the previous SP 800-61 incident response life cycle model’s phases to the corresponding CSF 2.0 Functions used in this document. Table 1. Previous incident response life cycle model’s phases and corresponding CSF 2.0 Functions Organizations should use the incident response life cycle framework or model that suits them best. The model in this document is based on CSF 2.0 to take advantage of the wealth of resources available for CSF 2.0 and aid organizations that are already using the CSF. The appropriate incident response life cycle framework or model for an organization depends on many factors; for example, larger and more technology-dependent organizations are likely to benefit more from using a framework or model emphasizing continuous improvement than other organizations would. Regardless of the incident response life cycle framework or model used, every organization should take incident response into consideration throughout their cybersecurity risk management activities. 2.2. Incident Response Roles and Responsibilities In the past, incident response
+
+[guide.pdf-p14-c2] text, printed page 6
+than other organizations would. Regardless of the incident response life cycle framework or model used, every organization should take incident response into consideration throughout their cybersecurity risk management activities. 2.2. Incident Response Roles and Responsibilities In the past, incident response activities were performed almost exclusively by incident handlers from the organization’s own incident response team. Today, while incident handlers are still critically important, most organizations increasingly recognize that the success of their incident response efforts depend on the participation of many internal and external parties who hold a wide variety of roles and responsibilities and may be spread around the world. Roles and responsibilities will differ for each organization and may also differ within an organization based on the nature of a particular incident.
+
+[guide.pdf-p14-c3] table, printed page 6
+Previous Incident Response Life Cycle Model Phase: Preparation
+CSF 2.0 Functions: Govern
+
+[guide.pdf-p14-c4] table, printed page 6
+Previous Incident Response Life Cycle Model Phase: Preparation
+CSF 2.0 Functions: Identify (all Categories)
+
+[guide.pdf-p14-c5] table, printed page 6
+Previous Incident Response Life Cycle Model Phase: Preparation
+CSF 2.0 Functions: Protect
+
+[guide.pdf-p14-c6] table, printed page 6
+Previous Incident Response Life Cycle Model Phase: Detection & Analysis
+CSF 2.0 Functions: Detect
+
+[guide.pdf-p14-c7] table, printed page 6
+Previous Incident Response Life Cycle Model Phase: Detection & Analysis
+CSF 2.0 Functions: Identify (Improvement Category)
+
+[guide.pdf-p14-c8] table, printed page 6
+Previous Incident Response Life Cycle Model Phase: Containment, Eradication & Recovery
+CSF 2.0 Functions: Respond
+
+[guide.pdf-p14-c9] table, printed page 6
+Previous Incident Response Life Cycle Model Phase: Containment, Eradication & Recovery
+CSF 2.0 Functions: Recover
+
+[guide.pdf-p14-c10] table, printed page 6
+Previous Incident Response Life Cycle Model Phase: Containment, Eradication & Recovery
+CSF 2.0 Functions: Identify (Improvement Category)
+
+[guide.pdf-p14-c11] table, printed page 6
+Previous Incident Response Life Cycle Model Phase: Post-Incident Activity
+CSF 2.0 Functions: Identify (Improvement Category)
+
+[guide.pdf-p20-c1] table, printed page 12
+CSF Element: GV.OC-04
+CSF Element Description: Critical objectives, capabilities, and services that external stakeholders depend on or expect from the organization are understood and communicated
+Priority: Medium
+Recommendations, Considerations, Notes: N1: Understanding critical external dependencies on the organization’s operations can aid in prioritizing response and recovery efforts.
+
+[guide.pdf-p20-c2] table, printed page 12
+CSF Element: GV.OC-05
+CSF Element Description: Outcomes, capabilities, and services that the organization depends on are understood and communicated
+Priority: Medium
+Recommendations, Considerations, Notes: N1: Understanding critical dependencies on external resources (e.g., cloud-based hosting providers and managed service providers) can aid in prioritizing response and recovery efforts.
+
+[guide.pdf-p20-c3] table, printed page 12
+CSF Element: GV.RM (Risk Management Strategy)
+CSF Element Description: The organization’s priorities, constraints, risk tolerance and appetite statements, and assumptions are established, communicated, and used to support operational risk decisions
+Priority: Low
+
+[guide.pdf-p20-c4] table, printed page 12
+CSF Element: GV.RM-01
+CSF Element Description: Risk management objectives are established and agreed to by organizational stakeholders
+Priority: Low
+
+[guide.pdf-p20-c5] table, printed page 12
+CSF Element: GV.RM-02
+CSF Element Description: Risk appetite and risk tolerance statements are established, communicated, and maintained
+Priority: Low
+
+[guide.pdf-p20-c6] table, printed page 12
+CSF Element: GV.RM-03
+CSF Element Description: Cybersecurity risk management activities and outcomes are included in enterprise risk management processes
+Priority: Medium
+Recommendations, Considerations, Notes: R1: Have processes in place so that incident-related decision-making will be informed by other types of risks that the organization faces (e.g., privacy, operational, safety, reputational, AI) and not just cybersecurity risks in isolation.
+
+[guide.pdf-p20-c7] table, printed page 12
+CSF Element: GV.RM-04
+CSF Element Description: Strategic direction that describes appropriate risk response options is established and communicated
+Priority: Low
+
+[guide.pdf-p20-c8] table, printed page 12
+CSF Element: GV.RM-05
+CSF Element Description: Lines of communication across the organization are established for cybersecurity risks, including risks from suppliers and other third parties
+Priority: Low
+
+[guide.pdf-p20-c9] table, printed page 12
+CSF Element: GV.RM-06
+CSF Element Description: A standardized method for calculating, documenting, categorizing, and prioritizing cybersecurity risks is established and communicated
+Priority: Medium
+Recommendations, Considerations, Notes: N1: Having a standardized method for calculating cybersecurity risks can aid in prioritizing response and recovery efforts and in comparing the estimated and actual impacts of incidents. N2: Such a method can also be used to establish criteria and inform decision making on when to escalate or elevate incident response activities.
