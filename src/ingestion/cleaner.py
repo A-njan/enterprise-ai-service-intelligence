@@ -22,48 +22,89 @@ def clean_text(text, headers):
     return "\n".join(lines), printed_page
 
 
-# Part 3: turn a messy table into simple rows
-def clean_table(table):
+# Part 3: split one raw row into real columns
+def split_row(row, columns):
+    width = len(row) // columns
+    cells = []
+    for i in range(columns):
+        group = row[i * width:(i + 1) * width]
+        is_new = group[0] is not None
+        text = next((" ".join(cell.split()) for cell in group if cell), "")
+        cells.append((is_new, text))
+    return cells
+
+
+# Part 4: add a piece of text to a cell, but never twice
+def add_text(row, column, text):
+    if text and text not in row[column]:
+        row[column] = f"{row[column]} {text}".strip()
+
+
+# Part 5: rebuild one table. last_row is the last row of the page before.
+def clean_table(table, last_header, last_row):
+    raw = [row for row in table if any(row)]
+    columns = sum(1 for cell in raw[0] if cell) if raw else 0
+    if columns < 2 or len(raw[0]) % columns:
+        return None, []
+
+    header = [text for _, text in split_row(raw[0], columns)]
     rows = []
-    first_cell = ""
-    for row in table:
-        cells = [" ".join((cell or "").split()) for cell in row]
-        others = [cell for cell in cells[1:] if cell]
-        if cells[0]:
-            first_cell = cells[0]
-        if others:
-            rows.append([first_cell] + others if first_cell else others)
-    return rows
+    for raw_row in raw[1:]:
+        cells = split_row(raw_row, columns)
+        new = [text if is_new else "" for is_new, text in cells]
+        more = ["" if is_new else text for is_new, text in cells]
+
+        current = rows[-1] if rows else (last_row if header == last_header else None)
+        if current:
+            for column, text in enumerate(more):
+                add_text(current, column, text)
+
+        if not any(new):
+            continue
+        if not new[0] and not rows and current:
+            for column, text in enumerate(new):
+                add_text(current, column, text)
+            continue
+        if not new[0] and current:
+            new[0] = current[0]
+        rows.append(new)
+    return header, rows
 
 
-# Part 4: clean every page
+# Part 6: clean every page
 def clean_pages(pages):
     headers = find_headers(pages)
     cleaned = []
+    last_header, last_row = None, None
     for page in pages:
         text, printed_page = clean_text(page["text"], headers)
-        tables = [clean_table(table) for table in page["tables"]]
+        tables = []
+        for table in page["tables"]:
+            header, rows = clean_table(table, last_header, last_row)
+            if rows:
+                tables.append({"header": header, "rows": rows})
+                last_header, last_row = header, rows[-1]
         cleaned.append({
             "page": page["page"],
             "printed_page": printed_page,
             "text": text,
-            "tables": [table for table in tables if table],
+            "tables": tables,
         })
     return cleaned, headers
 
 
-# Part 5: run it and save a report
+# Part 7: run it and save a report
 if __name__ == "__main__":
     pages, headers = clean_pages(read_pdf("data/guide.pdf"))
 
     report = [f"Removed lines: {sorted(headers)}"]
-    for number in (10, 14, 20):
+    for number in (10, 14, 19, 20, 21):
         page = pages[number - 1]
         report.append(f"\n--- PDF page {number}, printed page {page['printed_page']} ---")
-        report.append(page["text"][:300])
         report.append(f"Tables: {len(page['tables'])}")
         for table in page["tables"]:
-            report.extend(" | ".join(row) for row in table)
+            report.append("HEADER: " + " | ".join(table["header"]))
+            report.extend(" | ".join(row) for row in table["rows"])
 
     result = "\n".join(report)
     print(result)
