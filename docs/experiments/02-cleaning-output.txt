@@ -1,0 +1,65 @@
+Removed lines: ['April 2025 Considerations for Cyber Risk Management', 'NIST SP 800-61r3 Incident Response Recommendations and']
+
+--- PDF page 10, printed page 2 ---
+1. Introduction
+Within this document, an event is any observable occurrence that involves computing assets,
+including physical and virtual platforms, networks, services, and cloud environments. Examples
+of events are user login attempts, the installation of software updates, and an application
+respo
+Tables: 0
+
+--- PDF page 14, printed page 6 ---
+(e.g., detecting the presence of a new threat and characterizing its behavior) and communicate
+those lessons to the appropriate personnel so that the organization’s incident response and
+other cybersecurity risk management policies, processes, and practices can be adjusted as
+needed.
+Table 1 maps th
+Tables: 1
+Previous Incident Response Life Cycle Model Phase | CSF 2.0 Functions
+Preparation | Govern
+Preparation | Identify (all Categories)
+Preparation | Protect
+Detection & Analysis | Detect
+Detection & Analysis | Identify (Improvement Category)
+Containment, Eradication & Recovery | Respond
+Containment, Eradication & Recovery | Recover
+Containment, Eradication & Recovery | Identify (Improvement Category)
+Post-Incident Activity | Identify (Improvement Category)
+
+--- PDF page 20, printed page 12 ---
+CSF Element CSF Element Description Priority Recommendations, Considerations, Notes
+regarding cybersecurity — notifications, data breach reporting, and
+including privacy and civil other aspects of incident response.
+liberties obligations — are
+understood and managed
+GV.OC-04 Critical objectives, cap
+Tables: 1
+CSF Element | CSF Element Description | Priority | Recommendations, Considerations, Notes
+regarding cybersecurity — | notifications, data breach reporting, and other aspects of incident response. | notifications, data breach reporting, and
+including privacy and civil | other aspects of incident response.
+liberties obligations — are
+understood and managed
+GV.OC-04 | Critical objectives, capabilities, and services that external stakeholders depend on or expect from the organization are understood and communicated | Medium | N1: Understanding critical external dependencies on the organization’s operations can aid in prioritizing response and recovery efforts.
+GV.OC-05 | Outcomes, capabilities, and services that the organization depends on are understood and communicated | Medium | N1: Understanding critical dependencies on
+GV.OC-05 | external resources (e.g., cloud-based
+GV.OC-05 | hosting providers and managed service
+GV.OC-05 | providers) can aid in prioritizing response
+GV.OC-05 | and recovery efforts.
+GV.RM (Risk Management Strategy) | The organization’s priorities, constraints, risk tolerance and appetite statements, and assumptions are established, communicated, and used to support operational risk decisions | Low
+GV.RM-01 | Risk management objectives are | Low
+GV.RM-01 | established and agreed to by
+GV.RM-01 | organizational stakeholders
+GV.RM-02 | Risk appetite and risk tolerance statements are established, communicated, and maintained | Low
+GV.RM-03 | Cybersecurity risk management activities and outcomes are included in enterprise risk management processes | Medium | R1: Have processes in place so that
+GV.RM-03 | incident-related decision-making will be
+GV.RM-03 | informed by other types of risks that the
+GV.RM-03 | organization faces (e.g., privacy,
+GV.RM-03 | operational, safety, reputational, AI) and
+GV.RM-03 | not just cybersecurity risks in isolation.
+GV.RM-04 | Strategic direction that describes appropriate risk response options is established and communicated | Low
+GV.RM-05 | Lines of communication across | Low
+GV.RM-05 | the organization are established
+GV.RM-05 | for cybersecurity risks, including
+GV.RM-05 | risks from suppliers and other
+GV.RM-05 | third parties
+GV.RM-06 | A standardized method for calculating, documenting, categorizing, and prioritizing cybersecurity risks is established and communicated | Medium | N1: Having a standardized method for calculating cybersecurity risks can aid in prioritizing response and recovery efforts and in comparing the estimated and actual impacts of incidents. N2: Such a method can also be used to establish criteria and inform decision

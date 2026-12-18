@@ -1,0 +1,120 @@
+Pages: 48
+Pages with tables: [10, 14, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43]
+Pages without text: []
+Lines on more than half of the pages: ['April 2025 Considerations for Cyber Risk Management', 'NIST SP 800-61r3 Incident Response Recommendations and', 'CSF Element CSF Element Description Priority Recommendations, Considerations, Notes']
+
+--- Page 10: text ---
+NIST SP 800-61r3 Incident Response Recommendations and
+April 2025 Considerations for Cyber Risk Management
+1. Introduction
+Within this document, an event is any observable occurrence that involves computing assets,
+including physical and virtual platforms, networks, services, and cloud environments. Examples
+of events are user login attempts, the installation of software updates, and an application
+responding to a transaction request. Many events focus on security or have security
+implications. Adverse events are any events associated with a negative consequence regardless
+of cause, including natural disasters, power failures, or cybersecurity attacks. This guide
+addresses only adverse cybersecurity events. Additional analysis is often needed to determine
+whether adverse cybersecurity events indicate that a cybersecurity incident has occurred.
+A cybersecurity incident (or simply incident) is
+…an occurrence that actually or imminently jeopardizes, without lawful
+authority, the integrity, confidentiality, or availability of information or
+an information system; or constitutes a violation or imminent threat of
+violation of law, security policies, security procedures, or acceptable use
+policies. [FISMA2014]
+Examples of incidents include an attacker:
+• Employing a botnet to send high volumes of connection requests to an internet-facing
+service, making it unavailable to legitimate service users
+• Obtaining administrative credentials at a software-as-a-service provider, which puts
+sensitive tenant data entrusted to that provider at risk
+• Intruding upon an organization’s business network to steal credentials and use them to
+instruct industrial control systems to shut down or destroy critical physical components,
+causing a major service disruption
+• Deploying ransomware to prevent the use of computer systems and cause multiple data
+breaches by copying files from those systems
+• Using phishing emails to compromise user accounts and using those accounts to commit
+financial fraud
+• Identifying a new vulnerability in network management appliances and exploiting the
+vulnerability to gain unauthorized access to network communications
+• Compromising a vendor’s software, which is subsequently distributed to customers in its
+compromised state
+Because of the damage that cybersecurity incidents can inflict on organizations and their
+customers, business partners, and others, it is vital to respond quickly and effectively when an
+incident occurs. Effective implementation of incident response processes enables systematic
+responses to and recovery from incidents by analyzing information and taking appropriate
+action. This reduces cybersecurity and enterprise risks by minimizing data loss or theft, the
+disruption of services, and the overall impact of incidents. Lessons learned from incident
+response activities and root cause analysis help improve cybersecurity risk management and
+2
+
+--- Page 10: first table ---
+['…an occurrence that actually or imminently jeopardizes, without lawful']
+['authority, the integrity, confidentiality, or availability of information or']
+['an information system; or constitutes a violation or imminent threat of']
+['violation of law, security policies, security procedures, or acceptable use']
+['policies. [FISMA2014]']
+
+--- Page 14: text ---
+NIST SP 800-61r3 Incident Response Recommendations and
+April 2025 Considerations for Cyber Risk Management
+(e.g., detecting the presence of a new threat and characterizing its behavior) and communicate
+those lessons to the appropriate personnel so that the organization’s incident response and
+other cybersecurity risk management policies, processes, and practices can be adjusted as
+needed.
+Table 1 maps the previous SP 800-61 incident response life cycle model’s phases to the
+corresponding CSF 2.0 Functions used in this document.
+Table 1. Previous incident response life cycle model’s phases and corresponding CSF 2.0 Functions
+Previous Incident Response Life Cycle Model Phase CSF 2.0 Functions
+Govern
+Preparation Identify (all Categories)
+Protect
+Detect
+Detection & Analysis
+Identify (Improvement Category)
+Respond
+Containment, Eradication & Recovery Recover
+Identify (Improvement Category)
+Post-Incident Activity Identify (Improvement Category)
+Organizations should use the incident response life cycle framework or model that suits them
+best. The model in this document is based on CSF 2.0 to take advantage of the wealth of
+resources available for CSF 2.0 and aid organizations that are already using the CSF. The
+appropriate incident response life cycle framework or model for an organization depends on
+many factors; for example, larger and more technology-dependent organizations are likely to
+benefit more from using a framework or model emphasizing continuous improvement than
+other organizations would. Regardless of the incident response life cycle framework or model
+used, every organization should take incident response into consideration throughout their
+cybersecurity risk management activities.
+2.2. Incident Response Roles and Responsibilities
+In the past, incident response activities were performed almost exclusively by incident handlers
+from the organization’s own incident response team. Today, while incident handlers are still
+critically important, most organizations increasingly recognize that the success of their incident
+response efforts depend on the participation of many internal and external parties who hold a
+wide variety of roles and responsibilities and may be spread around the world. Roles and
+responsibilities will differ for each organization and may also differ within an organization based
+on the nature of a particular incident.
+6
+
+--- Page 14: first table ---
+['', None, None, '', None, None]
+['', 'Previous Incident Response Life Cycle Model Phase', '', '', 'CSF 2.0 Functions', '']
+['', None, None, '', None, None]
+['', None, None, '', None, None]
+['Preparation', None, None, '', 'Govern', '']
+[None, None, None, '', None, None]
+[None, None, None, '', None, None]
+[None, None, None, '', 'Identify (all Categories)', '']
+[None, None, None, '', None, None]
+[None, None, None, '', None, None]
+[None, None, None, '', 'Protect', '']
+['', None, None, '', None, None]
+['Detection & Analysis', None, None, 'Detect', None, None]
+[None, None, None, 'Identify (Improvement Category)', None, None]
+['', None, None, '', None, None]
+['Containment, Eradication & Recovery', None, None, '', 'Respond', '']
+[None, None, None, '', None, None]
+[None, None, None, '', None, None]
+[None, None, None, '', 'Recover', '']
+[None, None, None, '', None, None]
+[None, None, None, '', None, None]
+[None, None, None, '', 'Identify (Improvement Category)', '']
+['', None, None, '', None, None]
+['Post-Incident Activity', None, None, 'Identify (Improvement Category)', None, None]
