@@ -1,42 +1,28 @@
 RAGAS evaluation (judge gpt-6-luna) on the same 44 saved answers
 
-RAGAS faithfulness (average 0-1):      0.99
-RAGAS factual correctness, recall:     0.43
+RAGAS faithfulness (average 0-1):      0.97
+RAGAS factual correctness, recall:     0.72
 
 AGREEMENT WITH OUR OWN JUDGE:
-  faithfulness (ours: faithful, RAGAS: score = 1.0):          89%
-  correctness  (ours: correct, RAGAS: score >= 0.7):        39%
+  faithfulness (ours: faithful, RAGAS: score = 1.0):          93%
+  correctness  (ours: correct, RAGAS: score >= 0.7):        66%
 
 DISAGREEMENTS (read these yourself to decide who is right):
-  10 faithfulness: ours=False, RAGAS=1.00  | What does eradication involve?
+   8 faithfulness: ours=False, RAGAS=1.00  | What is the difference between escalation and elevation of an incident?
   15 faithfulness: ours=False, RAGAS=1.00  | When are lessons learned meetings usually held?
-  25 faithfulness: ours=True, RAGAS=0.67  | Should we talk to journalists after we get hacked?
-  27 faithfulness: ours=True, RAGAS=0.75  | How do we know when we can officially say the recovery is over?
   44 faithfulness: ours=False, RAGAS=1.00  | Was sollte eine Richtlinie zur Reaktion auf Sicherheitsvorfälle enthalten?
-   1 correctness: ours=correct, RAGAS=0.00  | Which six functions does CSF 2.0 use to organize incident response?
-   3 correctness: ours=correct, RAGAS=0.00  | What key elements should an incident response policy contain?
-   4 correctness: ours=correct, RAGAS=0.00  | What are incident response playbooks used for?
+   1 correctness: ours=correct, RAGAS=0.50  | Which six functions does CSF 2.0 use to organize incident response?
    5 correctness: ours=correct, RAGAS=0.00  | What does a High priority mean in the Community Profile?
-   7 correctness: ours=correct, RAGAS=0.00  | What are the four types of risk responses?
-  10 correctness: ours=correct, RAGAS=0.00  | What does eradication involve?
-  14 correctness: ours=correct, RAGAS=0.00  | What should an after-action report document?
-  15 correctness: ours=correct, RAGAS=0.00  | When are lessons learned meetings usually held?
-  16 correctness: ours=correct, RAGAS=0.00  | Which tools can correlate log events from multiple sources?
-  18 correctness: ours=correct, RAGAS=0.00  | Which older publication does this guide replace?
-  19 correctness: ours=correct, RAGAS=0.50  | What are indicators of compromise?
-  20 correctness: ours=correct, RAGAS=0.00  | What should be checked before restoring systems from backups?
+   6 correctness: ours=correct, RAGAS=0.67  | In the Community Profile, what does an item ID starting with C mean?
+  16 correctness: ours=correct, RAGAS=0.50  | Which tools can correlate log events from multiple sources?
   21 correctness: ours=correct, RAGAS=0.50  | Does a power outage count as an adverse event?
-  22 correctness: ours=correct, RAGAS=0.00  | Who gets to decide whether we shut down a critical service during an attack?
   23 correctness: ours=correct, RAGAS=0.00  | Our cloud provider handles part of our incident response. What should our contract with them cover?
-  25 correctness: ours=correct, RAGAS=0.00  | Should we talk to journalists after we get hacked?
   26 correctness: ours=correct, RAGAS=0.00  | Can we let the attacker keep going inside a sandbox so we can watch what they do?
-  29 correctness: ours=correct, RAGAS=0.00  | Why did NIST move the useful links out of the PDF onto a website?
-  31 correctness: ours=correct, RAGAS=0.00  | What is the priority of GV.OC-05?
+  28 correctness: ours=correct, RAGAS=0.33  | Someone outside says our servers are attacking them. How should we handle that?
   32 correctness: ours=correct, RAGAS=0.00  | What does GV.RM-03 recommend?
-  33 correctness: ours=correct, RAGAS=0.00  | What priority does GV.PO have?
   34 correctness: ours=correct, RAGAS=0.00  | What should be monitored under DE.CM-06?
   36 correctness: ours=correct, RAGAS=0.00  | What does RS.MA-02 say about new incident reports?
-  37 correctness: ours=correct, RAGAS=0.67  | What does PR.DS-11 cover and what is its priority?
   39 correctness: ours=correct, RAGAS=0.00  | Was ist ein Sicherheitsvorfall?
-  42 correctness: ours=correct, RAGAS=0.00  | Wen muss man bei einem Datenleck benachrichtigen?
-  44 correctness: ours=partial, RAGAS=0.80  | Was sollte eine Richtlinie zur Reaktion auf Sicherheitsvorfälle enthalten?
+  40 correctness: ours=correct, RAGAS=0.60  | Welche Rolle spielen Backups bei der Wiederherstellung nach einem Vorfall?
+  42 correctness: ours=correct, RAGAS=0.25  | Wen muss man bei einem Datenleck benachrichtigen?
+  44 correctness: ours=partial, RAGAS=0.75  | Was sollte eine Richtlinie zur Reaktion auf Sicherheitsvorfälle enthalten?
