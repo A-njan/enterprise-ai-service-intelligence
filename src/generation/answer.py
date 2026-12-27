@@ -3,8 +3,7 @@ from langchain_core.output_parsers import StrOutputParser
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_openai import ChatOpenAI
 
-from src.ingestion.embedder import with_retry
-from src.ingestion.store import get_client, get_store
+from src.retrieval.hybrid_search import HybridSearch
 
 load_dotenv()
 
@@ -37,18 +36,18 @@ def format_sources(documents):
     return "\n\n".join(parts)
 
 
-# Part 3: connect everything once: Qdrant, the retriever and the LLM
+# Part 3: connect everything once: hybrid search (meaning + keywords) and the LLM
+# Hybrid search was chosen after evaluation: see docs/experiments/07 and 09
 def build_rag():
-    store = get_store(get_client())
-    retriever = store.as_retriever(search_kwargs={"k": TOP_K})
+    search = HybridSearch()
     llm = ChatOpenAI(model=LLM_NAME)
     chain = PROMPT | llm | StrOutputParser()
-    return retriever, chain
+    return search, chain
 
 
 # Part 4: answer one question and return the answer and its sources
-def ask(question, retriever, chain):
-    documents = with_retry(lambda: retriever.invoke(question))
+def ask(question, search, chain):
+    documents = search.search(question, k=TOP_K)
     answer = chain.invoke({"context": format_sources(documents), "question": question})
     pages = sorted({document.metadata["page"] for document in documents})
     return answer, pages
@@ -56,20 +55,21 @@ def ask(question, retriever, chain):
 
 # Part 5: try some questions, including one the documents cannot answer
 if __name__ == "__main__":
-    retriever, chain = build_rag()
+    search, chain = build_rag()
     questions = [
         "What is a cybersecurity incident?",
         "What if our cloud provider is down?",
         "Was ist ein Sicherheitsvorfall?",
         "What is the priority of GV.OC-05?",
+        "What is ID.RA-02 about and what is its priority?",
         "Who won the football match yesterday?",
     ]
-    report = [f"LLM: {LLM_NAME}, chunks per question: {TOP_K}"]
+    report = [f"LLM: {LLM_NAME}, search: hybrid, chunks per question: {TOP_K}"]
     for question in questions:
-        answer, pages = ask(question, retriever, chain)
+        answer, pages = ask(question, search, chain)
         report.append(f"\nQUESTION: {question}\nANSWER: {answer}\nPAGES SEARCHED: {pages}")
 
     result = "\n".join(report)
     print(result)
-    with open("docs/experiments/06-first-answers.txt", "w", encoding="utf-8") as file:
+    with open("docs/experiments/10-hybrid-answers.txt", "w", encoding="utf-8") as file:
         file.write(result)

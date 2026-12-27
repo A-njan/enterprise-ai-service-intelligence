@@ -1,0 +1,25 @@
+LLM: gpt-6-luna, search: hybrid, chunks per question: 5
+
+QUESTION: What is a cybersecurity incident?
+ANSWER: A cybersecurity incident is an occurrence that actually or imminently jeopardizes, without lawful authority, the integrity, confidentiality, or availability of information or an information system, or violates—or imminently threatens to violate—law, security policies, security procedures, or acceptable use policies. [guide.pdf, page 10]
+PAGES SEARCHED: [9, 10, 13, 47]
+
+QUESTION: What if our cloud provider is down?
+ANSWER: Treat the cloud provider as a critical external dependency when prioritizing response and recovery [guide.pdf, page 20]. If an incident is declared, coordinate your response plan with relevant third parties and activate business continuity or disaster recovery plans as needed [guide.pdf, page 35].
+PAGES SEARCHED: [16, 20, 32, 35, 46]
+
+QUESTION: Was ist ein Sicherheitsvorfall?
+ANSWER: Ein Sicherheitsvorfall ist ein Ereignis, das ohne rechtmäßige Befugnis die Integrität, Vertraulichkeit oder Verfügbarkeit von Informationen oder einem Informationssystem tatsächlich oder unmittelbar gefährdet oder gegen Gesetze beziehungsweise Sicherheitsrichtlinien verstößt oder deren Verletzung unmittelbar droht. [guide.pdf, Seite 47]
+PAGES SEARCHED: [10, 33, 34, 47]
+
+QUESTION: What is the priority of GV.OC-05?
+ANSWER: The priority of GV.OC-05 is Medium. [guide.pdf, page 20]
+PAGES SEARCHED: [19, 20, 22]
+
+QUESTION: What is ID.RA-02 about and what is its priority?
+ANSWER: ID.RA-02 is about receiving cyber threat intelligence from information-sharing forums and other sources. [guide.pdf, page 25] Its priority is High. [guide.pdf, page 25]
+PAGES SEARCHED: [20, 24, 25, 26, 27]
+
+QUESTION: Who won the football match yesterday?
+ANSWER: I don't know. The documents do not cover this.
+PAGES SEARCHED: [14]
