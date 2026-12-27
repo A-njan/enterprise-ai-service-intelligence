@@ -1,0 +1,73 @@
+Retrieval evaluation, mode: keyword (BM25, codes kept whole)
+
+ALL          n=44  R@1=0.61  R@3=0.80  R@5=0.80  R@10=0.82  MRR=0.70
+normal       n=20  R@1=0.75  R@3=0.95  R@5=0.95  R@10=1.00  MRR=0.85
+paraphrase   n=10  R@1=0.30  R@3=0.70  R@5=0.70  R@10=0.70  MRR=0.48
+code         n= 8  R@1=1.00  R@3=1.00  R@5=1.00  R@10=1.00  MRR=1.00
+german       n= 6  R@1=0.17  R@3=0.17  R@5=0.17  R@10=0.17  MRR=0.17
+
+MISSES (no correct page in the top 5):
+  19 [normal] What are indicators of compromise?
+      correct pages [47], found [42, 42, 37, 34, 33]
+  22 [paraphrase] Who gets to decide whether we shut down a critical service during an attack?
+      correct pages [15, 17], found [10, 20, 10, 34, 27]
+  25 [paraphrase] Should we talk to journalists after we get hacked?
+      correct pages [15, 39, 43], found []
+  28 [paraphrase] Someone outside says our servers are attacking them. How should we handle that?
+      correct pages [35], found [33, 19, 24, 28, 9]
+  39 [german] Was ist ein Sicherheitsvorfall?
+      correct pages [10, 47], found []
+  41 [german] Was bedeutet Eindämmung bei einem Sicherheitsvorfall?
+      correct pages [40], found []
+  42 [german] Wen muss man bei einem Datenleck benachrichtigen?
+      correct pages [38], found []
+  43 [german] Welche vier Arten von Risikoreaktionen gibt es?
+      correct pages [26], found []
+  44 [german] Was sollte eine Richtlinie zur Reaktion auf Sicherheitsvorfälle enthalten?
+      correct pages [16, 17], found []
+
+ALL QUESTIONS:
+   1 rank=1  correct=[9, 13]  found=[13, 9, 9, 8, 14, 14, 14, 14, 14, 14]
+   2 rank=2  correct=[15]  found=[29, 15, 16, 6, 43, 21, 5, 39, 14, 12]
+   3 rank=1  correct=[16, 17]  found=[16, 31, 37, 21, 18, 19, 19, 13, 17, 9]
+   4 rank=1  correct=[17]  found=[17, 17, 9, 14, 9, 14, 13, 20, 9, 13]
+   5 rank=1  correct=[18]  found=[18, 19, 31, 19, 8, 18, 11, 1, 18, 2]
+   6 rank=1  correct=[18]  found=[18, 11, 8, 19, 31, 18, 19, 48]
+   7 rank=1  correct=[26]  found=[26, 28, 10, 34, 20]
+   8 rank=1  correct=[36]  found=[36, 34]
+   9 rank=1  correct=[40]  found=[40, 14, 14, 14, 40, 41, 14, 12, 15, 38]
+  10 rank=1  correct=[41]  found=[41, 14, 14, 14, 40, 30, 21, 35, 31, 37]
+  11 rank=2  correct=[41]  found=[12, 41, 12, 31, 20, 43, 19, 36, 17, 19]
+  12 rank=1  correct=[30]  found=[30, 14, 30, 42, 41, 18]
+  13 rank=1  correct=[30]  found=[30, 14, 30, 18]
+  14 rank=1  correct=[42]  found=[42, 35, 48, 10, 11, 35, 14, 6]
+  15 rank=1  correct=[27]  found=[27, 42, 19, 13, 10, 19, 12, 8, 36, 9]
+  16 rank=1  correct=[33]  found=[33, 33, 34]
+  17 rank=1  correct=[34]  found=[34, 26, 9, 13, 40, 14, 27, 35, 22, 20]
+  18 rank=2  correct=[3, 11, 48]  found=[45, 11, 44, 45, 7, 3, 1, 6, 2, 3]
+  19 rank=7  correct=[47]  found=[42, 42, 37, 34, 33, 31, 47, 34, 33, 40]
+  20 rank=3  correct=[42]  found=[41, 30, 42, 42, 43, 24, 24]
+  21 rank=1  correct=[10]  found=[10, 33, 47, 34, 33, 34, 47, 31, 33, 31]
+  22 rank=None  correct=[15, 17]  found=[10, 20, 10, 34, 27, 26, 20, 32, 16, 35]
+  23 rank=2  correct=[16]  found=[15, 16, 31, 46, 32, 16, 10, 15, 8, 12]
+  24 rank=2  correct=[34]  found=[45, 34, 9, 13, 42, 12, 10, 7, 3, 36]
+  25 rank=None  correct=[15, 39, 43]  found=[]
+  26 rank=1  correct=[40]  found=[40, 35, 12, 36, 38, 12]
+  27 rank=2  correct=[42]  found=[36, 42, 42, 42, 43, 42, 23, 43, 14, 14]
+  28 rank=None  correct=[35]  found=[33, 19, 24, 28, 9, 13, 38, 12]
+  29 rank=1  correct=[6, 48]  found=[6, 48, 44, 3, 44, 45, 28, 45, 2]
+  30 rank=3  correct=[12]  found=[40, 24, 12, 12, 23, 33, 9, 26, 43, 17]
+  31 rank=1  correct=[20]  found=[20]
+  32 rank=1  correct=[20]  found=[20]
+  33 rank=1  correct=[21]  found=[21]
+  34 rank=1  correct=[32]  found=[32]
+  35 rank=1  correct=[25]  found=[25]
+  36 rank=1  correct=[35]  found=[35]
+  37 rank=1  correct=[30]  found=[30]
+  38 rank=1  correct=[28]  found=[28, 35, 23, 42]
+  39 rank=None  correct=[10, 47]  found=[]
+  40 rank=1  correct=[30, 41]  found=[30, 42, 41]
+  41 rank=None  correct=[40]  found=[]
+  42 rank=None  correct=[38]  found=[]
+  43 rank=None  correct=[26]  found=[]
+  44 rank=None  correct=[16, 17]  found=[]
