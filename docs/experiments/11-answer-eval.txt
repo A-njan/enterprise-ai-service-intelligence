@@ -1,0 +1,24 @@
+Answer evaluation: assistant gpt-6-luna, judge gpt-6-luna, hybrid search, k=5
+
+Correctness (correct=1, partial=0.5): 0.98
+  correct / partial / wrong: 42 / 2 / 0
+Faithfulness (no made-up facts):    0.93
+Cites a correct page:               1.00
+All citations from retrieved pages: 1.00
+False refusals (answerable, said I don't know): 0 of 44
+Correct refusals (no_answer, said I don't know): 6 of 6
+  normal      correctness=1.00  faithful=0.90
+  paraphrase  correctness=0.95  faithful=1.00
+  code        correctness=1.00  faithful=1.00
+  german      correctness=0.92  faithful=0.83
+
+PROBLEMS TO REVIEW:
+  10 [normal] What does eradication involve?
+      - unsupported: ['The answer says eradication often occurs after containment; the source says eradication may be necessary after containment, but does not state how often.']
+  15 [normal] When are lessons learned meetings usually held?
+      - unsupported: ['The answer says lessons-learned meetings are often held as recovery efforts conclude; the source says improvements are often identified when such meetings are held, not that the meetings themselves are often held.']
+  28 [paraphrase] Someone outside says our servers are attacking them. How should we handle that?
+      - partial: It says to monitor the report and take it seriously, but omits having mechanisms for third parties to report incidents.
+  44 [german] Was sollte eine Richtlinie zur Reaktion auf Sicherheitsvorfälle enthalten?
+      - partial: Die Antwort nennt Definitionen, Rollen und Befugnisse, Priorisierung sowie Leistungskennzahlen, lässt aber Engagement der Leitung, Zweck und Geltungsbereich aus.
+      - unsupported: ['The answer says that these items should be included in an incident response policy. The source lists the items but does not explicitly identify them as contents of that policy.']
